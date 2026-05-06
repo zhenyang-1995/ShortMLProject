@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+
+# Data cache
+data/cache/
+*.pkl.gz
+*.meta
+
+# Results / outputs
+experiments/
+*.json
+*.csv
+*.txt
+!all_stock_codes.json
+
+# Models
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# OS
+.DS_Store
+Thumbs.db
